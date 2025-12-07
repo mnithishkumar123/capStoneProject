@@ -1,0 +1,16 @@
+// Gradle snippet to enable Java 21 toolchain and release settings
+plugins {
+    id 'java'
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(21)
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release.set(21)
+}
+
+// Usage: apply from: 'gradle/java21-toolchain.gradle' in your build.gradle
