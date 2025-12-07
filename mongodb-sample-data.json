@@ -1,0 +1,248 @@
+[
+  {
+    "_id": "EMP1001",
+    "firstName": "Rahul",
+    "lastName": "Sharma",
+    "email": "rahul.sharma@test.com",
+    "phone": "9876543210",
+    "designation": "Software Engineer",
+    "department": "IT",
+    "status": "Active",
+    "skills": [
+      {
+        "skillName": "Java",
+        "proficiency": "Expert",
+        "yearsOfExperience": 3
+      },
+      {
+        "skillName": "Spring Boot",
+        "proficiency": "Expert",
+        "yearsOfExperience": 2
+      },
+      {
+        "skillName": "MongoDB",
+        "proficiency": "Intermediate",
+        "yearsOfExperience": 1
+      }
+    ]
+  },
+  {
+    "_id": "EMP1002",
+    "firstName": "Priya",
+    "lastName": "Patel",
+    "email": "priya.patel@test.com",
+    "phone": "9876543211",
+    "designation": "Senior Software Engineer",
+    "department": "IT",
+    "status": "Active",
+    "skills": [
+      {
+        "skillName": "Java",
+        "proficiency": "Expert",
+        "yearsOfExperience": 5
+      },
+      {
+        "skillName": "Microservices",
+        "proficiency": "Expert",
+        "yearsOfExperience": 3
+      },
+      {
+        "skillName": "Docker",
+        "proficiency": "Intermediate",
+        "yearsOfExperience": 2
+      }
+    ]
+  },
+  {
+    "_id": "EMP1003",
+    "firstName": "Amit",
+    "lastName": "Kumar",
+    "email": "amit.kumar@test.com",
+    "phone": "9876543212",
+    "designation": "HR Manager",
+    "department": "HR",
+    "status": "Active",
+    "skills": [
+      {
+        "skillName": "Recruitment",
+        "proficiency": "Expert",
+        "yearsOfExperience": 6
+      },
+      {
+        "skillName": "Employee Relations",
+        "proficiency": "Expert",
+        "yearsOfExperience": 5
+      },
+      {
+        "skillName": "HR Analytics",
+        "proficiency": "Intermediate",
+        "yearsOfExperience": 2
+      }
+    ]
+  },
+  {
+    "_id": "EMP1004",
+    "firstName": "Sneha",
+    "lastName": "Reddy",
+    "email": "sneha.reddy@test.com",
+    "phone": "9876543213",
+    "designation": "Finance Analyst",
+    "department": "Finance",
+    "status": "Active",
+    "skills": [
+      {
+        "skillName": "Financial Analysis",
+        "proficiency": "Expert",
+        "yearsOfExperience": 4
+      },
+      {
+        "skillName": "Excel",
+        "proficiency": "Expert",
+        "yearsOfExperience": 5
+      },
+      {
+        "skillName": "SAP",
+        "proficiency": "Intermediate",
+        "yearsOfExperience": 2
+      }
+    ]
+  },
+  {
+    "_id": "EMP1005",
+    "firstName": "Rajesh",
+    "lastName": "Singh",
+    "email": "rajesh.singh@test.com",
+    "phone": "9876543214",
+    "designation": "Admin Executive",
+    "department": "Admin",
+    "status": "Active",
+    "skills": [
+      {
+        "skillName": "Office Management",
+        "proficiency": "Expert",
+        "yearsOfExperience": 3
+      },
+      {
+        "skillName": "Vendor Management",
+        "proficiency": "Intermediate",
+        "yearsOfExperience": 2
+      }
+    ]
+  },
+  {
+    "_id": "EMP1006",
+    "firstName": "Anjali",
+    "lastName": "Verma",
+    "email": "anjali.verma@test.com",
+    "phone": "9876543215",
+    "designation": "Software Engineer",
+    "department": "IT",
+    "status": "Active",
+    "skills": [
+      {
+        "skillName": "Python",
+        "proficiency": "Expert",
+        "yearsOfExperience": 2
+      },
+      {
+        "skillName": "React",
+        "proficiency": "Intermediate",
+        "yearsOfExperience": 1
+      },
+      {
+        "skillName": "Node.js",
+        "proficiency": "Beginner",
+        "yearsOfExperience": 0
+      }
+    ]
+  },
+  {
+    "_id": "EMP1007",
+    "firstName": "Vikram",
+    "lastName": "Malhotra",
+    "email": "vikram.malhotra@test.com",
+    "phone": "9876543216",
+    "designation": "Lead Engineer",
+    "department": "IT",
+    "status": "Active",
+    "skills": [
+      {
+        "skillName": "Java",
+        "proficiency": "Expert",
+        "yearsOfExperience": 7
+      },
+      {
+        "skillName": "Architecture",
+        "proficiency": "Expert",
+        "yearsOfExperience": 4
+      },
+      {
+        "skillName": "AWS",
+        "proficiency": "Expert",
+        "yearsOfExperience": 3
+      }
+    ]
+  },
+  {
+    "_id": "EMP1008",
+    "firstName": "Meera",
+    "lastName": "Joshi",
+    "email": "meera.joshi@test.com",
+    "phone": "9876543217",
+    "designation": "HR Executive",
+    "department": "HR",
+    "status": "Inactive",
+    "skills": [
+      {
+        "skillName": "Training & Development",
+        "proficiency": "Intermediate",
+        "yearsOfExperience": 2
+      },
+      {
+        "skillName": "Performance Management",
+        "proficiency": "Beginner",
+        "yearsOfExperience": 1
+      }
+    ]
+  },
+  {
+    "_id": "EMP1009",
+    "firstName": "Ravi",
+    "lastName": "Gupta",
+    "email": "ravi.gupta@test.com",
+    "phone": "9876543218",
+    "designation": "Accountant",
+    "department": "Finance",
+    "status": "Active",
+    "skills": [
+      {
+        "skillName": "Accounting",
+        "proficiency": "Expert",
+        "yearsOfExperience": 5
+      },
+      {
+        "skillName": "Tally",
+        "proficiency": "Expert",
+        "yearsOfExperience": 4
+      }
+    ]
+  },
+  {
+    "_id": "EMP1010",
+    "firstName": "Kavita",
+    "lastName": "Sharma",
+    "email": "kavita.sharma@test.com",
+    "phone": "9876543219",
+    "designation": "Admin Assistant",
+    "department": "Admin",
+    "status": "Resigned",
+    "skills": [
+      {
+        "skillName": "Documentation",
+        "proficiency": "Intermediate",
+        "yearsOfExperience": 2
+      }
+    ]
+  }
+]
+
